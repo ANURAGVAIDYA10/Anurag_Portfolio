@@ -1,0 +1,153 @@
+#home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    padding: 0 2rem;
+    text-align: center;
+    position: relative;
+    margin-top: 50px;
+  }
+  .home-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    max-width: 1200px;
+    width: 100%;
+    padding: 2rem;
+  }
+  .home-text h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+  }
+  
+  .home-text p {
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.6;
+    max-width: 600px; 
+    margin: 0 auto;
+  }
+  .home-image {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .profile-image {
+    width: 200px; 
+    height: 200px;
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 5px solid #ff6347; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  }
+  .profile-image:hover {
+    transform: scale(1.1); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); 
+  }
+  .child{
+    position: absolute;
+    animation-name: moving;
+    animation-duration: 12s;
+    animation-iteration-count: infinite;   
+    bottom: -200px;      
+}
+/*javaScript*/
+#child1{
+    height: 50px;
+    width: 50px;
+    animation-delay: 0.5s;
+   left:100px;
+   background-image: url("https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png");
+   background-size: cover;
+  
+}
+/*java*/
+#child2{
+    height: 100px;
+    width: 150px;
+    animation-delay: 3s;
+    left: 500px;
+    background-image: url("https://download.logo.wine/logo/Java_(programming_language)/Java_(programming_language)-Logo.wine.png");
+    background-size: cover;
+}
+/*SpringBoot*/
+#child3{
+    height: 50px;
+    width: 70px;
+    animation-delay: 5s;
+    left: 100px;
+    background-image: url("https://i.pinimg.com/originals/bd/e9/75/bde975558b82fd6c2cb9c8e2a15339fc.png");
+   background-size: cover;
+   background-position: center;
+   
+}
+/*React*/
+#child4{
+    height: 50px;
+    width: 60px;
+    animation-delay: 5s;
+    left: 800px;
+    background-image: url("https://static-00.iconduck.com/assets.00/react-icon-2048x2048-o8k3ymqa.png");
+    background-size: cover;
+    border-radius: 50%;
+    background-position: center;
+}
+/*CSS*/
+#child5{
+    height: 50px;
+    width: 60px;
+    animation-delay: 6.5s;
+    left: 350px;
+    background-image: url("https://cdn4.iconfinder.com/data/icons/flat-brand-logo-2/512/css3-512.png");
+    background-size: cover;
+
+}
+/*SQL*/
+#child6{
+    height: 50px;
+    width: 60px;
+    background-image: url("https://icons.veryicon.com/png/o/application/designer-icon/sql-5.png");
+    background-size: cover;
+    animation-delay: 3s;
+    left: 1000px;
+}
+  
+
+  @media (max-width: 768px) {
+    .home-content {
+      padding: 1rem;
+    }
+  
+    .home-text h1 {
+      font-size: 2rem;
+    }
+  
+    .home-text p {
+      font-size: 1rem;
+    }
+  
+    .profile-image {
+      width: 150px;
+      height: 150px;
+    }
+  }
+    @keyframes moving{
+      0%{
+          bottom: -400px;
+          transform: rotate(0deg);
+      }
+      100%{
+          bottom: 100%;
+          transform: rotate(365deg);
+      }
+  }   
+  
+  

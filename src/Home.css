@@ -1,0 +1,133 @@
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #1e1e2f, #282c34);
+    color: white;
+    min-height: 100vh;
+}
+
+.hero-section {
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid lightblue;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(255, 204, 0, 0.5);
+    margin-bottom: 20px;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #ffcc00;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+.about-section {
+    max-width: 800px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.child {
+    position: absolute;
+    animation-name: moving;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    bottom: -100px;
+}
+
+.child {
+    height: 60px;
+    width: 60px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.child:hover {
+    transform: scale(1.1);
+}
+
+/* JavaScript */
+#child1 {
+    animation-delay: 2s;
+    left: 10%;
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png");
+}
+
+/* Java */
+#child2 {
+    animation-delay: 3s;
+    left: 25%;
+    background-image: url("https://banner2.cleanpng.com/20180605/vkg/aa9zmd6ku.webp");
+}
+
+/* SpringBoot */
+#child3 {
+    animation-delay: 6s;
+    left: 40%;
+    background-image: url("https://i.pinimg.com/originals/bd/e9/75/bde975558b82fd6c2cb9c8e2a15339fc.png");
+}
+
+/* React */
+#child4 {
+    animation-delay: 7s;
+    left: 55%;
+    background-image: url("https://static-00.iconduck.com/assets.00/react-icon-2048x2048-o8k3ymqa.png");
+    border-radius: 50%;
+}
+
+/* CSS */
+#child5 {
+    animation-delay: 4s;
+    left: 70%;
+    background-image: url("https://cdn4.iconfinder.com/data/icons/flat-brand-logo-2/512/css3-512.png");
+}
+
+/* SQL */
+#child6 {
+    animation-delay: 5s;
+    left: 85%;
+    background-image: url("https://icons.veryicon.com/png/o/application/designer-icon/sql-5.png");
+}
+
+@keyframes moving {
+    0% {
+        bottom: -100px;
+        transform: rotate(0deg);
+    }
+    100% {
+        bottom: 100%;
+        transform: rotate(360deg);
+    }
+}
+
+
+
+
+
+
+

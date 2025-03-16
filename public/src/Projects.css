@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+ 
+  .Project-section {
+    padding: 40px 20px;
+    background-color: #f4f4f4;
+    text-align: center;
+  }
+  
+  .project-content h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .project-content p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+  }
+  
+ 
+  .project-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px; 
+    justify-items: center; 
+  }
+  
+ 
+  .education-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .education-card h3 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .education-card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); 
+  }
+
+  #btn1 {
+    padding: 12px 20px; 
+    background-color: lightgreen; 
+    color: white; 
+    font-size: 16px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    transition: all 0.3s ease; 
+    margin-top: 15px; 
+  }
+  
+  #btn1:hover {
+    background-color: darkgreen; 
+    transform: translateY(-5px); 
+  }
+  
+  #btn1:active {
+    transform: translateY(1px);
+    background-color: darkgreen; }
+  
+ 
+  @media (max-width: 768px) {
+    .project-cards {
+      grid-template-columns: repeat(2, 1fr); 
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .project-cards {
+      grid-template-columns: 1fr; 
+    }
+  }
+  
